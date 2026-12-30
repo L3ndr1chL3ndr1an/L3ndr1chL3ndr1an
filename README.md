@@ -1,5 +1,7 @@
 # About me:
 
+- :books: Learning Python, databases and SQL.
+
 - 🌱 I’m exploring **vibe coding** and AI-assisted development.
 
 - 🧠 I’m experimenting with **prompt engineering** and building interactive 3D worlds.
